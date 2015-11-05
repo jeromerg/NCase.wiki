@@ -23,8 +23,10 @@ Layers
         - End-users should see/use only this layer
         - Artefacts following 'Zapi' pattern
         - Extension methods used to add functionalities to artefacts
-    - Api : required to add new functionalities. Contains interfaces that are not in Ui of artefact models and services
-    - Imp : all implementations
+    - Api
+        - Contains interfaces of artefact models and services that are not in Ui 
+    - Imp
+        - all implementations
 - Back : Accent put on functionalities
     - Api
     - Imp
