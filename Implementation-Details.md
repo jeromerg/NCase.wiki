@@ -2,7 +2,7 @@
 Guidelines
 ----------
 
-- 100% dependency injection. No static critical implementations
+- 100% dependency injection: No critical static implementations
 - 100% DI-Container agnostic. The final wiring is performed by [autofac](http://autofac.org/), but the core implementation of NCase has no dependency to it.
 - Dependency Checking: [NsDepCop][nsdepcop] checks multiple dependency rules to enforce layering of the framework.
 
