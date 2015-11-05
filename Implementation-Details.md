@@ -18,14 +18,16 @@ In addition, re-usable utility classes are commited in a separated assembly call
 Layers
 ------
 
-- Front
-    - Ui  : the only layer to use
-    - Api : 
-    - Imp
-- Back
+- Front : Accent put on usability
+    - Ui
+        - End-users should see/use only this layer
+        - Artefacts following 'Zapi' pattern
+        - Extension methods used to add functionalities to artefacts
+    - Api : required to add new functionalities. Contains interfaces that are not in Ui of artefact models and services
+    - Imp : all implementations
+- Back : Accent put on functionalities
     - Api
     - Imp
-- All
-
+- All : contains Id classes
 
 [nsdepcop]: https://nsdepcop.codeplex.com/
