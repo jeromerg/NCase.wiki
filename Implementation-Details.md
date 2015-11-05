@@ -10,7 +10,7 @@ Three levels of abstraction
 ---------------------------
 
 - NCase: contains implementations like `AllCombinations`
-- NDsl: contains implementations like `Def`, base class of `AllCombinations`. A definition could be used in completely different contexts.
+- NDsl: contains implementations like `Def`, base class of `AllCombinations`. Alternative definitions could be implemented in completely different contexts.
 - NVisitor: extendable visitor implementations, used to perform analysis and transformations of definition records.
 
 In addition, re-usable utility classes are commited in a separated assembly called NUtil. It contains algorithms, linq extensions, and multiple utility classes.
